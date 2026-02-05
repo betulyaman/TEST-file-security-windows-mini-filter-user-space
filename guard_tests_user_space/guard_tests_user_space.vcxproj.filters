@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\pal">
+      <UniqueIdentifier>{ff3d5257-a4ef-4763-8ec5-051175de04b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\sources">
+      <UniqueIdentifier>{82e421ef-681c-4edf-bc5b-95347fd422b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\sources\pal">
+      <UniqueIdentifier>{307d7957-0442-423d-8b6b-58db6e9ce0a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\tests">
+      <UniqueIdentifier>{420eb133-820a-463a-ba93-d4e2181084ea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\unity">
+      <UniqueIdentifier>{4d21de4e-eeaf-4425-82ff-ff8132aea223}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\tests">
+      <UniqueIdentifier>{0123a06a-333b-4ced-bca7-a5d5533a3616}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\unity">
+      <UniqueIdentifier>{58865664-cb5d-422b-b339-6f531c87b3e2}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\file-security-windows-mini-filter\Guard\core\include\circular_buffer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\file-security-windows-mini-filter\Guard\core\include\art_v2.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\file-security-windows-mini-filter\Guard\pal\include\pal_types.h">
+      <Filter>Header Files\pal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\file-security-windows-mini-filter\Guard\pal\include\pal_assert.h">
+      <Filter>Header Files\pal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\file-security-windows-mini-filter\Guard\pal\include\pal_atomic.h">
+      <Filter>Header Files\pal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\file-security-windows-mini-filter\Guard\pal\include\pal_math.h">
+      <Filter>Header Files\pal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\file-security-windows-mini-filter\Guard\pal\include\pal_memory.h">
+      <Filter>Header Files\pal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\file-security-windows-mini-filter\Guard\pal\include\pal_status.h">
+      <Filter>Header Files\pal</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\file-security-windows-mini-filter\Guard\tests\include\test_art.h">
+      <Filter>Header Files\tests</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Unity\src\unity.h">
+      <Filter>Header Files\unity</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Unity\src\unity_internals.h">
+      <Filter>Header Files\unity</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\file-security-windows-mini-filter\Guard\pal\user\pal_memory_user.c">
+      <Filter>Source Files\sources\pal</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\file-security-windows-mini-filter\Guard\pal\user\pal_atomic.c">
+      <Filter>Source Files\sources\pal</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\file-security-windows-mini-filter\Guard\pal\user\pal_math_user.c">
+      <Filter>Source Files\sources\pal</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\file-security-windows-mini-filter\Guard\core\src\circular_buffer.c">
+      <Filter>Source Files\sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\file-security-windows-mini-filter\Guard\core\src\art_v2.c">
+      <Filter>Source Files\sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\file-security-windows-mini-filter\Guard\tests\art\test_art.c">
+      <Filter>Source Files\tests</Filter>
+    </ClCompile>
+    <ClCompile Include="test_main.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Unity\src\unity.c">
+      <Filter>Source Files\unity</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
